@@ -1,15 +1,10 @@
 {
-  "run_time": "2026-12-03T03:59:40Z",
+  "run_time": "2026-12-04T05:21:33Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 16,
+  "days_with_success": 17,
   "items": 66,
-  "new_today": [
-    "AECO",
-    "ULTA"
-  ],
-  "gone_today": [
-    "BHP"
-  ],
+  "new_today": [],
+  "gone_today": [],
   "sources": [
     {
       "name": "txse_listings",
@@ -36,7 +31,7 @@
       "name": "yahoo_chart",
       "format": "json",
       "ok": true,
-      "count": 65,
+      "count": 66,
       "error": ""
     },
     {
